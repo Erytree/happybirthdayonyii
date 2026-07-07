@@ -5,36 +5,36 @@
  * No need to touch HTML, CSS, or any other JavaScript files.
  *
  * AVAILABLE SECTION TYPES:
- *   "greeting"      → Opening greeting with recipient's name
- *   "announcement"  → Birthday announcement text
- *   "chatbox"       → Chat message with typing animation
- *   "ideas"         → Sequential text reveals, one by one
- *   "quote"         → Styled quote card with optional author
- *   "countdown"     → Animated 3-2-1 countdown
- *   "stars"         → Twinkling stars background
- *   "fireworks"     → Colorful firework sparks burst
- *   "balloons"      → Floating balloon animation
- *   "profile"       → Profile photo with birthday wish
- *   "confetti"      → Confetti burst animation
- *   "closing"       → Closing message with replay button
+ * "greeting"      → Opening greeting with recipient's name
+ * "announcement"  → Birthday announcement text
+ * "chatbox"       → Chat message with typing animation
+ * "ideas"         → Sequential text reveals, one by one
+ * "quote"         → Styled quote card with optional author
+ * "countdown"     → Animated 3-2-1 countdown
+ * "stars"         → Twinkling stars background
+ * "fireworks"     → Colorful firework sparks burst
+ * "balloons"      → Floating balloon animation
+ * "profile"       → Profile photo with birthday wish
+ * "confetti"      → Confetti burst animation
+ * "closing"       → Closing message with replay button
  *
  * HOW TO USE:
- *   REMOVE a section  → Delete its object from the sections array
- *   DUPLICATE          → Copy-paste any section object
- *   REORDER            → Move the section object up/down in the array
- *   EDIT TEXT          → Change the string values
+ * REMOVE a section  → Delete its object from the sections array
+ * DUPLICATE          → Copy-paste any section object
+ * REORDER            → Move the section object up/down in the array
+ * EDIT TEXT          → Change the string values
  */
 
 const CONFIG = {
   // ── Recipient Info ────────────────────────────────────────────
-  name: "Irene",
-  photo: "./img/irene.jpg",       // Place your photo in the img/ folder
-  music: "./music/hbd.mpeg",      // Place your music in the music/ folder
+  name: "ONYII",
+  photo: "./img/onyii.jpeg",       // Place your photo in the img/ folder
+  music: "./music/monokrom.mp3",      // Place your music in the music/ folder
 
   // ── Theme Colors ──────────────────────────────────────────────
   // A toggle button lets the viewer switch between dark & light mode.
   colors: {
-    primary: "#f472b6",           // Main accent color (rose pink)
+    primary: "#f86fb6",           // Main accent color (rose pink)
     accent: "#60a5fa",            // Secondary accent color (sky blue)
     dark: {
       background: "#0f172a",      // Slate 900
@@ -55,8 +55,8 @@ const CONFIG = {
   sections: [
     {
       type: "greeting",
-      title: "Hi",
-      subtitle: "I really like your name btw!",
+      title: "Haii!",
+      subtitle: "Coba tebak hari ini hari apaa? CIEEE",
     },
     {
       type: "countdown",
@@ -65,29 +65,29 @@ const CONFIG = {
     },
     {
       type: "announcement",
-      text: "It's your birthday!! :D",
+      text: "13 JUNI!! HAPPY BIRTHDAY!! 🎂✨",
     },
     {
       type: "chatbox",
       message:
-        "Happy birthday to youu!! Wishing you a wonderful year ahead filled with joy, love, and endless happiness!",
-      buttonText: "Send",
+        "CIEEE ADA YANG ULTAH NIHH, Selamat ulang tahun yaa! Akhirnya resmi menginjak 15 nih, mampuss makinn tuaa aja wkwkwk. Semoga semuaa yang kamuu semogakann cepet tercapai yaaa dan sesuai dengan apa yang kamuu inginnkan, sehat terus dijagaa kesehatannyaa, jangan sering sering marahh yaa masa cantik cantik hobinyaa marahh, dan tetep jadi temen terbaikku yaa! Jangan bosen-bosen dengerin ceritaa ku yaa😁",
+      buttonText: "Kirim",
     },
     {
       type: "ideas",
       lines: [
-        "That's what I was going to do.",
-        "But then I stopped.",
-        "I realised, I wanted to do something <strong>special</strong>.",
-        "Because,",
-        "You are Special <span>:)</span>",
+        "Tadinya mau ngasih ucapan biasa aja...",
+        "Tapi dipikir-pikir...",
+        "Kayaknya kurang seru aja kalau cuma chat biasa.",
+        "Soalnya,",
+        "You are so <strong>special</strong> to me <span>:)</span>",
       ],
-      bigLetters: "SO",
+      bigLetters: "YAP",
     },
     {
       type: "quote",
-      text: "The more you praise and celebrate your life, the more there is in life to celebrate.",
-      author: "Oprah Winfrey",
+      text: "Cielahh tambahh tua, Nikmatin masa muda kamu, bikin banyak memori seruu masa masa SMA, kalo orang ngomong jelek tentang kamuu jangan dipeduliinn tetap jadi diri kamuu sendiri asal ituu positif. You're doing great!",
+      author: "Ipatt",
     },
     {
       type: "stars",
@@ -99,8 +99,8 @@ const CONFIG = {
     },
     {
       type: "profile",
-      wishTitle: "Happy Birthday!",
-      wishText: "May the js.prototypes always be with you! ;)",
+      wishTitle: "HBD Sekali Lagi! 🎉",
+      wishText: "Wish you all the best pokoknya, jangann pernah lupain akuu yaa! 😉",
     },
     {
       type: "fireworks",
@@ -112,8 +112,8 @@ const CONFIG = {
     },
     {
       type: "closing",
-      text: "Okay, now come back and tell me if you liked it.",
-      replayText: "Or click, if you want to watch it again.",
+      text: "Nah, sekarang buruan balik ke duniaa nyataa masa senyumm manis gituu gak dikasihh liat ke duniaa!",
+      replayText: "Atau klik ini kalau mau liat animasinya lagi.",
     },
   ],
 };
