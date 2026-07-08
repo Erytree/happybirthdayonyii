@@ -65,7 +65,7 @@ const CONFIG = {
     },
     {
       type: "announcement",
-      text: "13 JUNI!! HAPPY BIRTHDAY!! 🎂✨",
+      text: "13 JULY!! HAPPY BIRTHDAY!! 🎂✨",
     },
     {
       type: "chatbox",
@@ -76,17 +76,17 @@ const CONFIG = {
     {
       type: "ideas",
       lines: [
-        "Tadinya mau ngasih ucapan biasa aja...",
+        "Tadinya mau ngasih ucapann biasa aja...",
         "Tapi dipikir-pikir...",
-        "Kayaknya kurang seru aja kalau cuma chat biasa.",
+        "Kayaknya kurang seru ajaa kalau cuma chat biasa.",
         "Soalnya,",
         "You are so <strong>special</strong> to me <span>:)</span>",
       ],
-      bigLetters: "YAP",
+      bigLetters: "YAPP",
     },
     {
       type: "quote",
-      text: "Cielahh tambahh tua, Nikmatin masa muda kamu, bikin banyak memori seruu masa masa SMA, kalo orang ngomong jelek tentang kamuu jangan dipeduliinn tetap jadi diri kamuu sendiri asal ituu positif. You're doing great!",
+      text: "Cielahh tambahh tua, Nikmatin masa muda kamu yaa, bikin banyak memori seruu masa masa SMA, kalo orang ngomong jelek tentang kamuu jangan dipeduliinn tetap jadi diri kamuu sendiri asal ituu positif. You're doing great!",
       author: "Ipatt",
     },
     {
