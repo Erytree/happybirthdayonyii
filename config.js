@@ -29,7 +29,7 @@ const CONFIG = {
   // ── Recipient Info ────────────────────────────────────────────
   name: "ONYII",
   photo: "./img/onyii.jpeg",       // Place your photo in the img/ folder
-  music: "./music/monokrom.mp3",      // Place your music in the music/ folder
+  music: "./music/nadin-hbd.mp3",      // Place your music in the music/ folder
 
   // ── Theme Colors ──────────────────────────────────────────────
   // A toggle button lets the viewer switch between dark & light mode.
@@ -70,24 +70,24 @@ const CONFIG = {
     {
       type: "chatbox",
       message:
-        "CIEEE ADA YANG ULTAH NIHH, Selamat ulang tahun yaa! Akhirnya resmi menginjak 15 nih, mampuss makinn tuaa aja wkwkwk. Semoga semuaa yang kamuu semogakann cepet tercapai yaaa dan sesuai dengan apa yang kamuu inginnkan, sehat terus dijagaa kesehatannyaa, jangan sering sering marahh yaa masa cantik cantik hobinyaa marahh, dan tetep jadi temen terbaikku yaa! Jangan bosen-bosen dengerin ceritaa ku yaa😁",
+        "CIEEE ADA YANG ULTAH NIHH, Selamat ulang tahun yaa! Sekarang beneran 15 nih yee, mampuss dahh makinn tuaa aja wkwkwk. Semoga semuaa yang kamuu semogakann cepet tercapai yaaa dan sesuai dengan apa yang kamuu inginnkan, sehat terus dijagaa kesehatannyaa pola makan nyaa juga tuhh diperbaiki, jangan sering sering marahh yaa masa cantik cantik hobinyaa marahh, dan tetep jadi temen terbaikku yaa! Jangan bosen-bosen dengerin ceritaa ku yaa😁",
       buttonText: "Kirim",
     },
     {
       type: "ideas",
       lines: [
-        "Tadinya mau ngasih ucapann biasa aja...",
-        "Tapi dipikir-pikir...",
-        "Kayaknya kurang seru ajaa kalau cuma chat biasa.",
-        "Soalnya,",
+        "Tadinya mau ngasih ucapann biasa aja..",
+        "Tapi keknyaa kurang seruu aja gituu",
+        "udahh sering gak sihh kalau cumaa chat biasa",
+        "jadi kali ini agak beda, soalnyaa kann..",
         "You are so <strong>special</strong> to me <span>:)</span>",
       ],
       bigLetters: "YAPP",
     },
     {
       type: "quote",
-      text: "Cielahh tambahh tua, Nikmatin masa muda kamu yaa, bikin banyak memori seruu masa masa SMA, kalo orang ngomong jelek tentang kamuu jangan dipeduliinn tetap jadi diri kamuu sendiri asal ituu positif. You're doing great!",
-      author: "Ipatt",
+      text: "Cielahh tambahh tua, Nikmatin masa muda kamu yaa, bikin banyak memori seruu masa masa SMA, kalo orang ngomong jelek tentang kamuu jangan dipeduliinn tetap jadi diri kamuu sendiri asal ituu positif. You're doing great! SEMANGATT TERUSS YAA CANTIKK",
+      author: "Anak Smarid",
     },
     {
       type: "stars",
@@ -99,7 +99,7 @@ const CONFIG = {
     },
     {
       type: "profile",
-      wishTitle: "HBD Sekali Lagi! 🎉",
+      wishTitle: "HBD Sekali Lagi! ",
       wishText: "Wish you all the best pokoknya, jangann pernah lupain akuu yaa! 😉",
     },
     {
